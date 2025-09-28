@@ -3,9 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Perpetual Time - Магазин классических часов</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <header class="header">
+        <div class="header_container">
+            <div class="logo">
+                <h1 class="logo_text">Perpetual Time</h1>
+            </div>
+
+            <div class="cart-info">
+                <span class="cart-info_total">Сумма: ₽0</span>
+                <button class="cart-info_button">Корзина (0)</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main">
+        <section class="products">
+            <div class="products_container" id="products-container">
+                <!-- карточки товаров -->
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="footer_section">
+                <h3 class="footer_title">Perpetual Time</h3>
+                <p class="footer_text">Магазин классических часов</p>
+            </div>
+            <div class="footer_section">
+                <h3 class="footer_title">Контакты</h3>
+                <p class="footer_text">perpetual.time@mail.ru</p>
+                <p class="footer_text">+7 (987) 654-32-10</p>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p class="footer_copyright">&copy; 2025 Perpetual Time. Все права защищены.</p>
+        </div>
+    </footer>
+
+
+    <div class="modal cart-modal" style="display: none;">
+        <div class="modal__content">
+            <h2 class="modal__title">Корзина</h2>
+            <div class="cart-items">
+                <!-- товары, добавленные в корзину -->
+            </div>
+            <div class="cart-total">
+                <p class="cart-total__text">Итого: ₽0</p>
+                <button class="cart-total__button">Оформить заказ</button>
+            </div>
+            <button class="modal__close">×</button>
+        </div>
+    </div>
     
+
+    <script src="watches.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
