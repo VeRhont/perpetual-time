@@ -9,13 +9,13 @@ const watches = [
         id: 2,
         name: "Seiko 5 Sports SRPD55",
         price: 24500,
-        image: "images/seiko_5_sports_srpd55.jpg"
+        image: "images/seiko_5_sports_srpd55.webp"
     },
     {
         id: 3,
         name: "Citizen Eco-Drive BM8180",
         price: 15600,
-        image: "images/citizen_eco_drive_bm8180.jpg"
+        image: "images/citizen_eco_drive_bm8180.webp"
     },
     {
         id: 4,
@@ -33,13 +33,13 @@ const watches = [
         id: 6,
         name: "Omega Seamaster Diver 300M",
         price: 425000,
-        image: "images/omega_seamaster_diver_300m.jpg"
+        image: "images/omega_seamaster_diver_300m.webp"
     },
     {
         id: 7,
         name: "Breitling Navitimer B01 Chronograph",
         price: 685000,
-        image: "images/breitling_navitimer_b01.jpg"
+        image: "images/breitling_navitimer_b01.webp"
     },
     {
         id: 8,
@@ -51,13 +51,13 @@ const watches = [
         id: 9,
         name: "Casio F-91W",
         price: 1290,
-        image: "images/casio_f91w.jpg"
+        image: "images/casio_f91w.webp"
     },
     {
         id: 10,
         name: "Seiko Presage Cocktail Time",
         price: 38500,
-        image: "images/seiko_presage_cocktail_time.jpg"
+        image: "images/seiko_presage_cocktail_time.webp"
     },
     {
         id: 11,
