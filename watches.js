@@ -105,7 +105,7 @@ const watches = [
         id: 18,
         name: "Seiko Prospex SRPE93",
         price: 52800,
-        image: "images/seiko_prospex_srpe93.jpg"
+        image: "images/seiko_prospex_srpe93.webp"
     },
     {
         id: 19,
