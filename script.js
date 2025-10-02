@@ -1,25 +1,3 @@
-function setupCheckoutButton() {
-    const checkoutButton = document.getElementById('checkout_button');
-    if (!checkoutButton) return;
-
-    checkoutButton.addEventListener('click', function() {
-        if (cart.items.length === 0) {
-            alert('Корзина пуста!');
-            return;
-        }
-        alert('Заказ оформлен! Спасибо за покупку!');
-        cart.items = [];
-        cart.total = 0;
-        cart.count = 0;
-
-        saveCartToStorage();
-        updateCartDisplay();
-        closeCartModal();
-        renderCartItems();
-    });
-    
-}
-
 function createProductCard(product) {
     return `
         <article class="product_card" data-id="${product.id}">
@@ -49,11 +27,11 @@ function renderWatches() {
         watchesContainer.innerHTML += productCardHTML;
     });
 
-    addProductEventListeners();
+    addWatchesEventListeners();
 }
 
 
-function addProductEventListeners() {
+function addWatchesEventListeners() {
     const addToCartButtons = document.querySelectorAll('.product_card_button');
     
     addToCartButtons.forEach(button => {
@@ -89,5 +67,4 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     }
-
 });

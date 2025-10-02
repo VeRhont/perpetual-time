@@ -63,14 +63,38 @@
             <div class="cart_items" id="cart_items">
                 <!-- товары -->
             </div>
-            
+
+            <div class="order_form_container" id="order_form_container">
+                <form class="order_form" id="order_form">
+                    <div class="form_group">
+                        <label for="first_name">Имя *</label>
+                        <input type="text" id="first_name" name="firstName" required>
+                    </div>
+                    
+                    <div class="form_group">
+                        <label for="last_name">Фамилия *</label>
+                        <input type="text" id="last_name" name="lastName" required>
+                    </div>
+                    
+                    <div class="form_group">
+                        <label for="address">Адрес доставки *</label>
+                        <textarea id="address" name="address" rows="2" required></textarea>
+                    </div>
+                    
+                    <div class="form_group">
+                        <label for="phone">Контактный номер телефона *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </form>
+            </div>
+  
             <div class="cart_total">
                 <p class="cart_total_text">Итого: <span id="cart_total_amount">0</span> ₽</p>
                 <button class="cart_checkout_button" id="checkout_button">Оформить заказ</button>
             </div>
         </div>
     </div>
-    
+        
     <script src="utils.js"></script>
     <script src="watches.js"></script>
     <script src="modal.js"></script>

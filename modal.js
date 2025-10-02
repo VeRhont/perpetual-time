@@ -12,11 +12,12 @@ function closeCartModal() {
 function renderCartItems() {
     const cartItemsContainer = document.getElementById('cart_items');
     const cartTotalAmount = document.getElementById('cart_total_amount');
+    const orderFormContainer = document.getElementById('order_form_container');
     
     cartTotalAmount.textContent = formatPrice(cart.total);
-    cartItemsContainer.innerHTML = '';
     
     if (cart.items.length === 0) {
+        orderFormContainer.style.display = 'none';
         cartItemsContainer.innerHTML = `
             <div class="cart_empty">
                 <p>Корзина пуста</p>
@@ -24,7 +25,11 @@ function renderCartItems() {
             </div>
         `;
         return;
+    } else {
+        orderFormContainer.style.display = 'block';
     }
+
+    cartItemsContainer.innerHTML = '';
     
     cart.items.forEach(item => {
         const cartItemHTML = `
@@ -45,6 +50,27 @@ function renderCartItems() {
     });
     
     addCartEventListeners();
+}
+
+
+
+function isFormValid() {
+    const firstName = document.getElementById('first_name').value.trim();
+    const lastName = document.getElementById('last_name').value.trim();
+    const address = document.getElementById('address').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    
+    if (!firstName || !lastName || !address || !phone) {
+        alert('Пожалуйста, заполните все обязательные поля.');
+        return false;
+    }
+
+    if (!validatePhone(phone)) {
+        alert('Пожалуйста, введите корректный номер телефона.');
+        return false;
+    }
+    
+    return true;
 }
 
 
@@ -95,4 +121,47 @@ function removeFromCart(watchId) {
     cart.items = cart.items.filter(item => item.id !== watchId);
     updateCartTotals();
     renderCartItems(); 
+}
+
+
+function setupCheckoutButton() {
+    const checkoutButton = document.getElementById('checkout_button');
+    if (checkoutButton) {
+        checkoutButton.addEventListener('click', function() {
+            if (cart.items.length === 0) {
+                alert('Корзина пуста! Добавьте товары перед оформлением заказа.');
+                return;
+            }
+            if (!isFormValid()) {
+                return;
+            }
+            createOrder();
+        });
+    }
+}
+
+function createOrder() {
+    alert('Заказ создан!');
+    
+    clearCart();
+    clearForm();
+    closeCartModal();
+}
+
+
+function clearCart() {
+    cart.items = [];
+    cart.total = 0;
+    cart.count = 0;
+    saveCartToStorage();
+    updateCartDisplay();
+    renderCartItems();
+}
+
+
+function clearForm() {
+    document.getElementById('first_name').value = '';
+    document.getElementById('last_name').value = '';
+    document.getElementById('address').value = '';
+    document.getElementById('phone').value = '';
 }

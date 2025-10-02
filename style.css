@@ -218,11 +218,9 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    border-bottom: 1px solid #eee;
 }
 
 .modal_title {
-    margin: 0;
     color: var(--dark-blue);
 }
 
@@ -231,7 +229,7 @@ body {
     border: none;
     font-size: 24px;
     cursor: pointer;
-    color: #666;
+    color: var(--gray);
     padding: 0;
     width: 30px;
     height: 30px;
@@ -251,11 +249,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 10px 0;
-    border-bottom: 1px solid #f0f0f0;
-}
-
-.cart_item:last-child {
-    border-bottom: none;
+    border-top: 1px solid var(--light-gray);
 }
 
 .cart_item_info {
@@ -264,11 +258,10 @@ body {
 
 .cart_item_name {
     font-weight: bold;
-    margin-bottom: 5px;
 }
 
 .cart_item_price {
-    color: #666;
+    color: var(--gray);
     font-size: 14px;
 }
 
@@ -292,21 +285,20 @@ body {
 }
 
 .quantity_button:hover {
-    background: #1e3a5f;
-    color: white;
+    background: var(--accent);
+    color: var(--cream);
 }
 
 .cart_item_remove {
     background: none;
     border: none;
-    color: #ff4444;
     cursor: pointer;
     padding: 5px;
 }
 
 .cart_total {
     padding: 20px;
-    border-top: 1px solid #eee;
+    border-top: 1px solid var(--light-gray);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -319,8 +311,8 @@ body {
 }
 
 .cart_checkout_button {
-    background: #1e3a5f;
-    color: white;
+    background: var(--dark-blue);
+    color: var(--white);
     border: none;
     padding: 10px 20px;
     border-radius: 4px;
@@ -328,13 +320,57 @@ body {
     font-weight: bold;
 }
 
-
-
 .cart_empty {
     text-align: center;
     padding: 40px 20px;
-    color: #666;
+    color: var(--gray);
 }
+
+/* Стили для формы внутри корзины */
+.order_form_container {
+    padding: 0 20px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin: 15px 0;
+}
+
+.order_form {
+    padding: 15px 0;
+}
+
+.form_group {
+    margin-bottom: 15px;
+}
+
+.form_group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.form_group input,
+.form_group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form_group input:focus,
+.form_group textarea:focus {
+    outline: none;
+    border-color: #1e3a5f;
+}
+
+.form_group textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
 
 
 
